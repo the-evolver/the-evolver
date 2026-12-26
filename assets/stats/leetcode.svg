@@ -15,10 +15,10 @@
 
 <circle cx="92" cy="112" r="50" fill="none" stroke="#161b22" stroke-width="7"/>
 <circle cx="92" cy="112" r="50" fill="none" stroke="#ffc01e" stroke-width="7" stroke-linecap="round"
- stroke-dasharray="81.3 314.2" transform="rotate(-90 92 112)">
-<animate attributeName="stroke-dasharray" from="0 314.2" to="81.3 314.2" dur="1.2s" begin="0s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></circle>
+ stroke-dasharray="81.5 314.2" transform="rotate(-90 92 112)">
+<animate attributeName="stroke-dasharray" from="0 314.2" to="81.5 314.2" dur="1.2s" begin="0s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></circle>
 <g class="fade">
-<text x="92" y="116" class="big">1,075</text>
+<text x="92" y="116" class="big">1,077</text>
 <text x="92" y="134" class="sm">solved</text>
 </g>
 <g class="fade" style="animation-delay:.2s"><text x="190" y="66" class="k" style="fill:#00b8a3">Easy</text>
@@ -26,10 +26,10 @@
 <rect x="190" y="74" width="234" height="6" rx="3" fill="#161b22"/>
 <rect x="190" y="74" width="69.8" height="6" rx="3" fill="#00b8a3">
 <animate attributeName="width" from="0" to="69.8" dur="1s" begin="0s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect><text x="190" y="104" class="k" style="fill:#ffc01e">Medium</text>
-<text x="424" y="104" class="v" text-anchor="end">435<tspan class="k"> / 2,166</tspan></text>
+<text x="424" y="104" class="v" text-anchor="end">437<tspan class="k"> / 2,166</tspan></text>
 <rect x="190" y="112" width="234" height="6" rx="3" fill="#161b22"/>
-<rect x="190" y="112" width="47.0" height="6" rx="3" fill="#ffc01e">
-<animate attributeName="width" from="0" to="47.0" dur="1s" begin="0.15s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect><text x="190" y="142" class="k" style="fill:#ef4743">Hard</text>
+<rect x="190" y="112" width="47.2" height="6" rx="3" fill="#ffc01e">
+<animate attributeName="width" from="0" to="47.2" dur="1s" begin="0.15s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect><text x="190" y="142" class="k" style="fill:#ef4743">Hard</text>
 <text x="424" y="142" class="v" text-anchor="end">347<tspan class="k"> / 1,004</tspan></text>
 <rect x="190" y="150" width="234" height="6" rx="3" fill="#161b22"/>
 <rect x="190" y="150" width="80.9" height="6" rx="3" fill="#ef4743">
